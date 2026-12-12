@@ -1,0 +1,4 @@
+- Descripción de ambas estructuras.
+- Operaciones implementadas.
+- Organización del almacenamiento externo.
+- Resultados de las comparaciones de rendimiento.

@@ -1,0 +1,4 @@
+- Funcionamiento del Trie.
+- Estrategia de autocompletado por recencia.
+- Estrategia de autocompletado por frecuencia.
+- Comparación de ambas variantes.

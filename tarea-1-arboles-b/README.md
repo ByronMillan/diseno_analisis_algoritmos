@@ -1,61 +1,74 @@
-# 📂 README: Implementación de Árbol B y Árbol B+
+# Implementación de Árbol B y Árbol B+
 
-Este proyecto contiene la implementación en C++ de un **Árbol B** y un **Árbol B+** optimizados para simular el acceso a disco (I/O paginado). El objetivo es comparar el rendimiento en operaciones de inserción y búsqueda por rango bajo condiciones de alta carga ($N$ creciente).
+Implementación en C++ de un **Árbol B** y un **Árbol B+**, orientada a simular el acceso a disco mediante operaciones de entrada y salida (I/O) paginadas.
 
----
+El objetivo es comparar el rendimiento de ambas estructuras en operaciones de inserción y búsqueda por rango, considerando distintos tamaños de entrada (`N` creciente).
 
-## Requisitos del Sistema
+## Requisitos
 
-Para compilar y ejecutar el código, necesitarás:
+Para compilar y ejecutar el programa se necesita:
 
-1.  **Compilador C++11 o superior:** Se recomienda g++ (GCC) o Clang.
-2.  **Herramienta de Construcción:** Un entorno de terminal capaz de ejecutar comandos de compilación (Make, Bash o PowerShell).
+- **Compilador C++11 o superior:** se recomienda GCC (g++) o Clang.
+- **Terminal:** entorno capaz de ejecutar comandos de compilación y programas.
 
-### Herramienta Adicional (Opcional: Generación de Gráficos)
+# Implementación de Árbol B y Árbol B+
 
-Si utilizas el método de Python para generar los gráficos, el sistema debe tener instalado:
+Implementación en C++ de un **Árbol B** y un **Árbol B+**, orientada a simular el acceso a disco mediante operaciones de entrada y salida (I/O) paginadas.
 
-* **Python 3.x**
-* **Librerías Python:** Instala con `pip install matplotlib numpy`.
+El objetivo es comparar el rendimiento de ambas estructuras en operaciones de inserción y búsqueda por rango, considerando distintos tamaños de entrada (`N` creciente).
 
----
+## Requisitos
 
-## Instrucciones de Compilación y Ejecución
+Para compilar y ejecutar el programa se necesita:
 
-Sigue los siguientes pasos para construir y ejecutar los experimentos.
+- **Compilador C++11 o superior:** se recomienda GCC (g++) o Clang.
+- **Terminal:** entorno capaz de ejecutar comandos de compilación y programas.
 
-### 1. Compilación del Código
+### Generación de gráficos (opcional)
 
-Navega hasta el directorio raíz del proyecto y utiliza el siguiente comando para compilar todos los archivos fuente y generar el ejecutable **`programa`**:
+Si se utiliza Python para generar gráficos a partir de los resultados, se requiere:
+
+- Python 3.x.
+- Librerías `matplotlib` y `numpy`.
+
+Se pueden instalar mediante:
+
+```bash
+pip install matplotlib numpy
+```
+
+## Compilación
+
+Desde este directorio, ejecuta el siguiente comando:
 
 ```bash
 g++ -std=c++11 main.cpp Nodo.cpp ArbolB.cpp ArbolBPlus.cpp -o programa
 ```
 
-### 2. Ejecución del Programa
+Esto generará el ejecutable `programa`.
 
-Ejecuta el programa desde la terminal:
+## Ejecución
+
+Para ejecutar el programa:
 
 ```bash
 ./programa
 ```
 
-### 3. Salida de resultados
+Los resultados de los experimentos se mostrarán en la salida estándar (`stdout`).
 
-El programa imprimirá los resultados en la consola (stdout).
-
-Para generar el archivo de resultados directamente, usa:
+Si se desea guardar la salida en un archivo de texto:
 
 ```bash
 ./programa > resultados_experimento.txt
 ```
 
-## Archivos Entregados
+## Archivos
 
-1. **main.cpp:** Lógica de experimentos y control principal.
+| Archivo | Descripción |
+|---|---|
+| `main.cpp` | Lógica de los experimentos y control principal del programa. |
+| `Nodo.h` / `Nodo.cpp` | Definición e implementación de la clase `Nodo` base. |
+| `ArbolB.h` / `ArbolB.cpp` | Definición e implementación del Árbol B. |
+| `ArbolBPlus.h` / `ArbolBPlus.cpp` | Definición e implementación del Árbol B+. |
 
-2. **Nodo.h / Nodo.cpp:** Definición e implementación de la clase **Nodo** base.
-
-3. **ArbolB.h / ArbolB.cpp:** Definición e implementación del **Árbol B**.
-
-4. **ArbolBPlus.h / ArbolBPlus.cpp:** Definición e implementación del **Árbol B+**.

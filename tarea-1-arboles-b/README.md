@@ -11,19 +11,6 @@ Para compilar y ejecutar el programa se necesita:
 - **Compilador C++11 o superior:** se recomienda GCC (g++) o Clang.
 - **Terminal:** entorno capaz de ejecutar comandos de compilación y programas.
 
-# Implementación de Árbol B y Árbol B+
-
-Implementación en C++ de un **Árbol B** y un **Árbol B+**, orientada a simular el acceso a disco mediante operaciones de entrada y salida (I/O) paginadas.
-
-El objetivo es comparar el rendimiento de ambas estructuras en operaciones de inserción y búsqueda por rango, considerando distintos tamaños de entrada (`N` creciente).
-
-## Requisitos
-
-Para compilar y ejecutar el programa se necesita:
-
-- **Compilador C++11 o superior:** se recomienda GCC (g++) o Clang.
-- **Terminal:** entorno capaz de ejecutar comandos de compilación y programas.
-
 ### Generación de gráficos (opcional)
 
 Si se utiliza Python para generar gráficos a partir de los resultados, se requiere:
